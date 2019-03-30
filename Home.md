@@ -28,12 +28,33 @@ You may find (if loading an emulated file) that some of the channels are silent.
 
 ![](https://i.imgur.com/zReD7N0.png)
 
-You can also right-click to perform other actions on the channels. Left-clicking populates the grid with the properties of the channel; clicking on a property gives you some guidance on what it does.
+You can also right-click to perform other actions on the channels, or left-click a channel to view its settings and use the toolbar to perform the same actions.
+
+#### Toolbar
+
+* Add a file
+  * You already used this, it's the main way to get data in.
+* Add an empty channel
+  * Can be useful to add "placeholder" empty channels. You can then load data into the channel if wanted.
+* Clone channel
+  * Duplicates a channel. Can be useful if you want to copy the configuration from an existing channel, and then change the filename.
+* Move left
+* Move right
+  * Changes the ordering of the channels.
+* Copy settings to all channels
+  * Sets all channels' settings to match the selected one
+* Copy channel settings
+* Paste channel settings
+  * Copies and pastes the selected channel's settings via the system clipboard. You can also paste this into a text editor if you want to edit it - removing lines will make the data leave that setting unchanged when you paste.
+* Remove channel
+  * Allows you to remove one, all, or just the silent channels.
+
+Left-clicking a channel populates the grid with the properties of the channel; clicking on a property gives you some guidance on what it does.
 
 #### Adjustment
 
 * Scale
-  * This affects the vertical scaling of the waveform.
+  * This affects the vertical scaling of the waveform. Note that waveforms are not restricted from drawing outside their usual area if you set this to a large value.
 * ViewWidthInMilliseconds
 * ViewWidthInSamples
   * This affects the width of the sample you see, but does not affect what part of the data is used for inter-frame alignment.
@@ -92,5 +113,47 @@ You can also right-click to perform other actions on the channels. Left-clicking
       * Aligns to the first point in the window where the wave goes from below to above the zero line.
     * LibSidWiz.Triggers.WidestWaveTrigger
       * Scans the window for entire waveforms, then aligns to the left edge of the widest (lowest frequency) one found. If more than one of the same width is found, the leftmost is used. This is almost identical to the MiddleWidest algorithm.
+  * InvertedTrigger
+    * Makes the trigger algorithm invert its sense of what is "above" and "below" the zero line.
+  * TriggerLookaheadFrames
+    * Determines the size of the "window". 0 means "only look at this frame's data" - but this can cause desynchronisation on low frequencies (or high frame rates). 1 means the algorithm can look ahead into the next frame's data, 2 means it can look 2 frames ahead, etc.
 
-#### Level 4
+### Layout
+
+* Width
+* Height
+  * The dimensions of the video
+* Columns
+  * Determines how the channels are laid out. You normally need more columns when the channel count gets high.
+  * Channels are laid out left to right, then top to bottom.
+  * You can use empty channels to add padding if wanted.
+* Margins
+  * Applies some margins around the edge of the area used for drawing waveforms. This is most useful if you have a background image adding something around the wave area.
+* Vertical scaling/Apply
+  * Use this to apply a uniform Scale value to all channels, such that the largest amplitude across all channels is set to the specified percentage of the height - 100% means the waveforms will be drawn as large as possible without extending outside their areas.
+
+### Background
+
+You can select a background colour or an image to use. The image is stretched to fill the whole video. This can be useful to add branding or song info to the video.
+
+### Audio
+
+* Autogenerate master audio file
+  * If checked, the program will mix the input channels together to produce the final audio for the video. If unchecked, you can select the file to use yourself. This can be useful for emulated audio systems where the channels are not simply mixed together.
+* Apply ReplayGain
+  * If set, the master audio will have its volume normalised. You can;t use this when you use your own master audio.
+* Location
+  * Click to set the master audio file location.
+
+### Video
+
+* Frame rate
+  * Sets the video frame rate. This also affects the amount of data the triggering algorithm uses.
+* Preview
+  * Useful for trial runs (at a frameskip value of 1) and also for seeing the progress of your video render (generally at a higher frameskip, e.g. 60)
+* FFMPEG
+  * Enables rendering to a video file, via FFMPEG. You can set the location and also add extra parameters for the commandline. The default settings get you H.264 video in the YUV444 colourspace and AAC audio at 128kb/s.
+
+### Settings
+
+You can load and save all the settings (except the helper program locations) here. The files are simple JSON so you can edit them in a text editor - any settings not specified in the file will be left unaffected.
