@@ -20,9 +20,15 @@ Start with the channels tab. You should either have the files you want to draw i
 
 If you load an emulated audio file, you will be prompted to locate MultiDumper the first time. If the file has more than one song in it then you can select the one you want. It will then generate WAV files in the same directory as the file you chose.
 
-Once you have some channels loaded, you will see a preview. You can move the slider below the image to see the view at different times during the sound:
+Once you have some channels loaded, you will see a preview. You can move the trackbar below the image to see the view at different times during the sound:
 
 ![](https://i.imgur.com/uILMn0H.png)
+
+Once it has focus, you can also see:
+
+* The ticks correspond to 1s intervals
+* Pressing <kbd>←</kbd>/<kbd>↑</kbd>/<kbd>→</kbd>/<kbd>↓</kbd> moves by one frame
+* Pressing <kbd>Page Up</kbd>/<kbd>Page Down</kbd> moves by one second
 
 You may find (if loading an emulated file) that some of the channels are silent. You can remove these by right-clicking on them or from the "remove channel" dropdown:
 
