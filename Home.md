@@ -160,7 +160,8 @@ You can select a background colour or an image to use. The image is stretched to
 * FFMPEG
   * Enables rendering to a video file, via FFMPEG. You can set the location and also add extra parameters for the commandline. The default settings get you H.264 video in the YUV444 colourspace and AAC audio at 128kb/s.
   * You can add `-pix_fmt yuv422p` or `-pix_fmt yuv420p` to enable common types chroma subsampling which will reduce the video size (if you are using any colours) but will produce some blurriness on the colours
-  * See (the FFMPEG docs)[https://trac.ffmpeg.org/wiki/Encode/H.264] for parameters you might use to alter the encoding parameters - e.g. the `crf` and `preset` - or to select a hardware encoder.
+  * See [the FFMPEG docs](https://trac.ffmpeg.org/wiki/Encode/H.264) for parameters you might use to alter the encoding parameters - e.g. the `crf` and `preset`
+  * You can also use the `-c:v` parameter to select a different video codec, e.g. a hardware accelerated encoder for your system (although note that these tend to be lower quality).
 
 ### Settings
 
