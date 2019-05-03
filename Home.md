@@ -59,6 +59,8 @@ Left-clicking a channel populates the grid with the properties of the channel; c
 
 #### Adjustment
 
+* Crop
+  * Set this to "True" to constrain anything drawn to its rectangle. This isn't necessary unless the Scale is set such that peaks reach above 100%.
 * Scale
   * This affects the vertical scaling of the waveform. Note that waveforms are not restricted from drawing outside their usual area if you set this to a large value.
 * ViewWidthInMilliseconds
