@@ -147,7 +147,7 @@ You can select a background colour or an image to use. The image is stretched to
 * Autogenerate master audio file
   * If checked, the program will mix the input channels together to produce the final audio for the video. If unchecked, you can select the file to use yourself. This can be useful for emulated audio systems where the channels are not simply mixed together.
 * Apply ReplayGain
-  * If set, the master audio will have its volume normalised. You can;t use this when you use your own master audio.
+  * If set, the master audio will have its volume normalised. You can't use this when you use your own master audio.
 * Location
   * Click to set the master audio file location.
 
