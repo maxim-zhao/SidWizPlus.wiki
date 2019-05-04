@@ -44,6 +44,8 @@ You can also right-click to perform other actions on the channels, or left-click
   * Can be useful to add "placeholder" empty channels. You can then load data into the channel if wanted.
 * Clone channel
   * Duplicates a channel. Can be useful if you want to copy the configuration from an existing channel, and then change the filename.
+* Split stereo channel
+  * If the channel data has some stereo separation, this will convert it into two channels, for the left and right sides respectively. If there is no stereo separation then it will let you know and offer to just clone the channel anyway.
 * Move left
 * Move right
   * Changes the ordering of the channels.
@@ -100,6 +102,8 @@ Left-clicking a channel populates the grid with the properties of the channel; c
   * The file used for this channel. You can load a new WAV file from here.
 * Length, Max, SampleRate
   * Details about the loaded data. These are not editable.
+* Side
+  * Allows you to select the left or right channels for stereo files. Has no effect if the file is mono.
 
 #### Triggering
 
