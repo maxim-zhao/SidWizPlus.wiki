@@ -8,7 +8,7 @@ In order to automatically convert emulated video game music files, you will need
 
 ## Commandline
 
-The commandline version of SidWizPlus has a reasonably extensive usage guide built in.
+The commandline version of SidWizPlus has a reasonably extensive usage guide built in. Note however that it has some functionality not found in the GUI, and also omits some functionality found in the GUI. You probably want to use the GUI.
 
 ## GUI
 
