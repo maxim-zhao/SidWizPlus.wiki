@@ -91,6 +91,8 @@ Left-clicking a channel populates the grid with the properties of the channel; c
   * Settings for how the label is drawn.
 * LineColor, LineWidth
   * Settings for how the waveform line is drawn.
+* SmoothLines
+  * Set to True to draw the wave lines with anti-aliasing; False to draw lines "pixelated". The latter is faster but (arguably) looks worse.
 * ZeroLineColor, ZeroLineWidth
   * Settings for a line drawn at the centre point of the wave.
 
