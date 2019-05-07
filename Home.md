@@ -8,6 +8,8 @@ In order to automatically convert some emulated video game music files, you will
 
 In order to automatically convert C64 SID emulated video game music files, you will need a copy of [SidPlayFP](https://sourceforge.net/projects/sidplay-residfp/).
 
+In order to not-automatically convert modules (MOD, XM, S3M, MPTM, ...), I recommend [OpenMPT](https://openmpt.org/). It lets you convert files using its "Lossless export" option, in either channel or instrument modes.
+
 ## Commandline
 
 The commandline version of SidWizPlus has a reasonably extensive usage guide built in. Note however that it has some functionality not found in the GUI, and also omits some functionality found in the GUI. You probably want to use the GUI.
