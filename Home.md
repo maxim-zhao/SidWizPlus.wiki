@@ -4,7 +4,9 @@
 
 In order to render videos, you will need a copy of [FFMPEG](https://ffmpeg.org/). You can download builds at https://ffmpeg.zeranoe.com/builds/.
 
-In order to automatically convert emulated video game music files, you will need a copy of [MultiDumper](https://bitbucket.org/losnoco/multidumper). You can download a build I made here: https://github.com/maxim-zhao/SidWizPlus/releases/tag/multidumper
+In order to automatically convert some emulated video game music files, you will need a copy of [MultiDumper](https://bitbucket.org/losnoco/multidumper). You can download a build I made here: https://github.com/maxim-zhao/SidWizPlus/releases/tag/multidumper
+
+In order to automatically convert C64 SID emulated video game music files, you will need a copy of [SidPlayFP](https://sourceforge.net/projects/sidplay-residfp/).
 
 ## Commandline
 
@@ -16,9 +18,9 @@ The commandline version of SidWizPlus has a reasonably extensive usage guide bui
 
 ### Channels
 
-Start with the channels tab. You should either have the files you want to draw in WAV format, or use the built-in MultiDumper integration to open a VGM, NSF, GBS, AY, SPC, etc file. Use the first toolbar button to open your file(s).
+Start with the channels tab. You should either have the files you want to draw in WAV format, or use the built-in MultiDumper/SidPlayFP integration to open a VGM, NSF, GBS, AY, SPC, SID, etc file. Use the first toolbar button to open your file(s).
 
-If you load an emulated audio file, you will be prompted to locate MultiDumper the first time. If the file has more than one song in it then you can select the one you want. It will then generate WAV files in the same directory as the file you chose.
+If you load an emulated audio file, you will be prompted to locate the necessary program the first time. If the file has more than one song in it then you can select the one you want. It will then generate WAV files in the same directory as the file you chose.
 
 Once you have some channels loaded, you will see a preview. You can move the trackbar below the image to see the view at different times during the sound:
 
