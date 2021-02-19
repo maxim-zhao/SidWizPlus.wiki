@@ -110,6 +110,8 @@ Left-clicking a channel populates the grid with the properties of the channel; c
   * Details about the loaded data. These are not editable.
 * Side
   * Allows you to select the left or right channels for stereo files. Has no effect if the file is mono.
+* HighPassFilter
+  * If set to false, the audio is not filtered at all. If set to true, a high pass filter at 20Hz is applied. This will act to cancel any DC offset - but will change some "flat" wave shapes into slopes. This is especially useful when the waveform is not centred on the zero line, which is common in some FM instruments.
 
 #### Triggering
 
