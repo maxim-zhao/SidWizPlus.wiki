@@ -95,6 +95,8 @@ Left-clicking a channel populates the grid with the properties of the channel; c
   * Settings for how the label is drawn.
 * LineColor, LineWidth
   * Settings for how the waveform line is drawn.
+* RenderIfSilent
+  * If set to True, silent channels are drawn (as a flat line). If False, silent channels render as a message to let you know the channel is silent. If the channel has any sound at all, this has no effect.
 * SmoothLines
   * Set to True to draw the wave lines with anti-aliasing; False to draw lines "pixelated". The latter is faster but (arguably) looks worse.
 * ZeroLineColor, ZeroLineWidth
@@ -133,6 +135,8 @@ Left-clicking a channel populates the grid with the properties of the channel; c
       * Aligns to the first point in the window where the wave goes from below to above the zero line.
     * LibSidWiz.Triggers.WidestWaveTrigger
       * Scans the window for entire waveforms, then aligns to the left edge of the widest (lowest frequency) one found. If more than one of the same width is found, the leftmost is used. This is almost identical to the MiddleWidest algorithm.
+  * ExternalTriggerFilename
+    * Allows you to specify a different wave file to use for triggering than rendering. This can be useful for complex FM waveforms that "jank" with the other algorithms, but requires you to have a way to render the channel with a basic waveform.
   * InvertedTrigger
     * Makes the trigger algorithm invert its sense of what is "above" and "below" the zero line.
   * TriggerLookaheadFrames
