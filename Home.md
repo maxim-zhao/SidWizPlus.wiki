@@ -4,7 +4,7 @@
 
 In order to render videos, you will need a copy of [FFMPEG](https://ffmpeg.org/). You can download builds at https://ffmpeg.zeranoe.com/builds/.
 
-In order to automatically convert some emulated video game music files, you will need a copy of [MultiDumper](https://bitbucket.org/losnoco/multidumper). You can download a build I made here: https://github.com/maxim-zhao/SidWizPlus/releases/tag/multidumper
+In order to automatically convert some emulated video game music files, you will need a copy of [MultiDumper](https://bitbucket.org/losnoco/multidumper). You can download a build I made here: https://github.com/maxim-zhao/multidumper/releases/ This custom version is necessary to enable sampling rates other than 44100Hz for the automatic conversion.
 
 In order to automatically convert C64 SID emulated video game music files, you will need a copy of [SidPlayFP](https://sourceforge.net/projects/sidplay-residfp/).
 
@@ -108,12 +108,12 @@ Left-clicking a channel populates the grid with the properties of the channel; c
   * Will be populated with any errors when loading the file.
 * Filename
   * The file used for this channel. You can load a new WAV file from here.
+* HighPassFilter
+  * If set to false, the audio is not filtered at all. If set to true, a high pass filter at 20Hz is applied. This will act to cancel any DC offset - but will change some "flat" wave shapes into slopes. This is especially useful when the waveform is not centred on the zero line, which is common in some FM instruments.
 * Length, Max, SampleRate
   * Details about the loaded data. These are not editable.
 * Side
   * Allows you to select the left or right channels for stereo files. Has no effect if the file is mono.
-* HighPassFilter
-  * If set to false, the audio is not filtered at all. If set to true, a high pass filter at 20Hz is applied. This will act to cancel any DC offset - but will change some "flat" wave shapes into slopes. This is especially useful when the waveform is not centred on the zero line, which is common in some FM instruments.
 
 #### Triggering
 
@@ -140,7 +140,9 @@ Left-clicking a channel populates the grid with the properties of the channel; c
   * InvertedTrigger
     * Makes the trigger algorithm invert its sense of what is "above" and "below" the zero line.
   * TriggerLookaheadFrames
-    * Determines the size of the "window". 0 means "only look at this frame's data" - but this can cause desynchronisation on low frequencies (or high frame rates). 1 means the algorithm can look ahead into the next frame's data, 2 means it can look 2 frames ahead, etc.
+    * Determines the size of the "window". 0 means "only look at this frame's data" - but this can cause desynchronisation on low frequencies (or high frame rates). 1 means the algorithm can look ahead into the next frame's data, 2 means it can look 2 frames ahead, etc. It is best to leave this at 0 most of the time.
+  * TriggerLookaheadOnFailureFrames
+    * Determines the size of the "window" used if the "normal" one fails (see TriggerLookaheadFrames above). Set this to a small value to enable better synchronisation on low tones which may not fit in a single frame, especially if you have a higher frame rate.
 
 ### Layout
 
@@ -177,10 +179,20 @@ You can select a background colour or an image to use. The image is stretched to
   * Useful for trial runs (at a frameskip value of 1) and also for seeing the progress of your video render (generally at a higher frameskip, e.g. 60)
 * FFMPEG
   * Enables rendering to a video file, via FFMPEG. You can set the location and also add extra parameters for the commandline. The default settings get you H.264 video in the YUV444 colourspace and AAC audio at 128kb/s.
-  * You can add `-pix_fmt yuv422p` or `-pix_fmt yuv420p` to enable common types chroma subsampling which will reduce the video size (if you are using any colours) but will produce some blurriness on the colours
-  * See [the FFMPEG docs](https://trac.ffmpeg.org/wiki/Encode/H.264) for parameters you might use to alter the encoding parameters - e.g. the `crf` and `preset`
-  * You can also use the `-c:v` parameter to select a different video codec, e.g. a hardware accelerated encoder for your system (although note that these tend to be lower quality).
 
 ### Settings
 
 You can load and save all the settings (except the helper program locations) here. The files are simple JSON so you can edit them in a text editor - any settings not specified in the file will be left unaffected.
+
+### Programs
+
+Here you can manage the paths to the tools used, and some options for how they are invoked.
+
+* FFMPEG
+  * Extra parameters: These are injected into the commandline after the inputs are defined, but before the output is. You can use this to tweak aspects of the encoding process.
+    * You can add `-pix_fmt yuv422p` or `-pix_fmt yuv420p` to enable common types of chroma subsampling which will reduce the video size (if you are using any colours) but will produce some blurriness on the colours
+    * See [the FFMPEG docs](https://trac.ffmpeg.org/wiki/Encode/H.264) for parameters you might use to alter the encoding parameters - e.g. the `crf` and `preset` parameters
+    * You can also use the `-c:v` parameter to select a different video codec, e.g. a hardware accelerated encoder for your system (although note that these tend to be lower quality).
+* MultiDumper
+  * Sampling rate: the sampling rate of the WAV files produced when converting from other formats using MultiDumper.
+* SidPlay
