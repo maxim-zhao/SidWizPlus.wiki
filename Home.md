@@ -40,25 +40,33 @@ You may find (if loading an emulated file) that some of the channels are silent.
 
 You can also right-click to perform other actions on the channels, or left-click a channel to view its settings and use the toolbar to perform the same actions.
 
+![](popup-menu.png)
+
 #### Toolbar
 
 * ![](add-a-file.png) Add a file
   * You already used this, it's the main way to get data in.
 * ![](add-empty-channel.png) Add an empty channel
   * Can be useful to add "placeholder" empty channels. You can then load data into the channel if wanted.
-* Clone channel
-  * Duplicates a channel. Can be useful if you want to copy the configuration from an existing channel, and then change the filename.
-* Split stereo channel
-  * If the channel data has some stereo separation, this will convert it into two channels, for the left and right sides respectively. If there is no stereo separation then it will let you know and offer to just clone the channel anyway.
-* Move left
-* Move right
+* ![](move-left.png) Move left
+* ![](move-right.png) Move right
   * Changes the ordering of the channels.
-* Copy settings to all channels
-  * Sets all channels' settings to match the selected one
-* Copy channel settings
-* Paste channel settings
+* ![](clone.png) Clone channel
+  * Duplicates a channel. Can be useful if you want to copy the configuration from an existing channel, and then change the filename.
+* ![](split.png) Split stereo channel
+  * If the channel data has some stereo separation, this will convert it into two channels, for the left and right sides respectively. If there is no stereo separation then it will let you know and offer to just clone the channel anyway.
+* ![](copy.png) Copy channel settings
+* ![](paste.png) Paste channel settings
   * Copies and pastes the selected channel's settings via the system clipboard. You can also paste this into a text editor if you want to edit it - removing lines will make the data leave that setting unchanged when you paste.
-* Remove channel
+* ![](apply-to-all.png) Copy settings to all channels
+  * Sets all channels' settings to match the selected one
+* ![](save-defaults.png) Save as default settings
+  * All channels added in future will have settings based on the current one
+* ![](load-defauls.png) Reset to default settings
+  * Resets the channel settings to the defaults
+* ![](remove-labels.png) Remove labels
+  * Blanks all channels' labels
+* ![](remove.png) Remove channel
   * Allows you to remove one, all, or just the silent channels.
 
 Left-clicking a channel populates the grid with the properties of the channel; clicking on a property gives you some guidance on what it does.
