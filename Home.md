@@ -16,7 +16,7 @@ The commandline version of SidWizPlus has a reasonably extensive usage guide bui
 
 ## GUI
 
-![](https://i.imgur.com/pMzji8p.png)
+![](mainwindow.png)
 
 ### Channels
 
@@ -26,7 +26,7 @@ If you load an emulated audio file, you will be prompted to locate the necessary
 
 Once you have some channels loaded, you will see a preview. You can move the trackbar below the image to see the view at different times during the sound:
 
-![](https://i.imgur.com/uILMn0H.png)
+![](file-loaded.png)
 
 Once it has focus, you can also see:
 
@@ -36,15 +36,15 @@ Once it has focus, you can also see:
 
 You may find (if loading an emulated file) that some of the channels are silent. You can remove these by right-clicking on them or from the "remove channel" dropdown:
 
-![](https://i.imgur.com/zReD7N0.png)
+![](remove-dropdown.png)
 
 You can also right-click to perform other actions on the channels, or left-click a channel to view its settings and use the toolbar to perform the same actions.
 
 #### Toolbar
 
-* Add a file
+* ![](add-a-file.png) Add a file
   * You already used this, it's the main way to get data in.
-* Add an empty channel
+* ![](add-empty-channel.png) Add an empty channel
   * Can be useful to add "placeholder" empty channels. You can then load data into the channel if wanted.
 * Clone channel
   * Duplicates a channel. Can be useful if you want to copy the configuration from an existing channel, and then change the filename.
