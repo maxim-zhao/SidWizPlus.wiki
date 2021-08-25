@@ -95,8 +95,8 @@ Left-clicking a channel populates the grid with the properties of the channel; c
   * How the border is drawn. Note that borders overlap each other.
 * BorderEdges
   * If set to false, borders won't be drawn on the outside edges. This is useful when there are margins applied.
-* FillColor
-  * The waveform fill colour. Transparent by default. You can use this to get "solid" wave shapes.
+* FillBase, FillColor
+  * The waveform fill colour and baseline for what gets filled. Colour is Transparent by default. You can use this to get "solid" wave shapes. The base position of 0 corresponds to the centre line; -1 is the bottom of the channel's area, +1 is the top. Other values allow different effects.
 * Label
   * The channel label. This is automatically guessed from the filename when you load it.
 * LabelAlignment, LabelColor, LabelFont, LabelMargins
