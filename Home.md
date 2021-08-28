@@ -202,5 +202,5 @@ Here you can manage the paths to the tools used, and some options for how they a
     * See [the FFMPEG docs](https://trac.ffmpeg.org/wiki/Encode/H.264) for parameters you might use to alter the encoding parameters - e.g. the `crf` and `preset` parameters
     * You can also use the `-c:v` parameter to select a different video codec, e.g. a hardware accelerated encoder for your system (although note that these tend to be lower quality).
 * MultiDumper
-  * Sampling rate: the sampling rate of the WAV files produced when converting from other formats using MultiDumper.
+  * Sampling rate: the sampling rate of the WAV files produced when converting from other formats using MultiDumper. This only takes effect if using a version of MultiDumper that supports it.
 * SidPlay
