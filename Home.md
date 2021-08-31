@@ -1,5 +1,7 @@
 # Usage guide
 
+![](logo.png)
+
 ## Extra programs
 
 In order to render videos, you will need a copy of [FFMPEG](https://ffmpeg.org/). You can download builds at https://ffmpeg.zeranoe.com/builds/.
