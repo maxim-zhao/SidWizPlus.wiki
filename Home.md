@@ -5,6 +5,7 @@
 In order to render videos, you will need a copy of [FFMPEG](https://ffmpeg.org/). You can download builds at https://ffmpeg.zeranoe.com/builds/.
 
 In order to automatically convert some emulated video game music files like:
+
 * VGM/VGZ
 * NSF
 * NSFE
@@ -15,7 +16,9 @@ In order to automatically convert some emulated video game music files like:
 * SAP
 * KSS
 * HES
+
 ...you will need a copy of [MultiDumper](https://bitbucket.org/losnoco/multidumper). You can download a build I made here: https://github.com/maxim-zhao/multidumper/releases/ This custom version is necessary to enable additional configurable behaviour not found in the "original" version:
+
 * Sampling rates other than 44100Hz
 * Loop count for formats that have length data
 * Playback length for formats that do not have length data
