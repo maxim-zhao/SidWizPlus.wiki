@@ -4,11 +4,28 @@
 
 In order to render videos, you will need a copy of [FFMPEG](https://ffmpeg.org/). You can download builds at https://ffmpeg.zeranoe.com/builds/.
 
-In order to automatically convert some emulated video game music files, you will need a copy of [MultiDumper](https://bitbucket.org/losnoco/multidumper). You can download a build I made here: https://github.com/maxim-zhao/multidumper/releases/ This custom version is necessary to enable sampling rates other than 44100Hz for the automatic conversion.
+In order to automatically convert some emulated video game music files like:
+* VGM/VGZ
+* NSF
+* NSFE
+* SPC
+* GBS
+* AY
+* GYM
+* SAP
+* KSS
+* HES
+...you will need a copy of [MultiDumper](https://bitbucket.org/losnoco/multidumper). You can download a build I made here: https://github.com/maxim-zhao/multidumper/releases/ This custom version is necessary to enable additional configurable behaviour not found in the "original" version:
+* Sampling rates other than 44100Hz
+* Loop count for formats that have length data
+* Playback length for formats that do not have length data
+* Fade-out time
 
 In order to automatically convert C64 SID emulated video game music files, you will need a copy of [SidPlayFP](https://sourceforge.net/projects/sidplay-residfp/).
 
 In order to not-automatically convert modules (MOD, XM, S3M, MPTM, ...), I recommend [OpenMPT](https://openmpt.org/). It lets you convert files using its "Lossless export" option, in either channel or instrument modes.
+
+For MIDI files, I wrote a tool called [MIDISplit](https://github.com/maxim-zhao/midisplit) which can convert a single MIDI file into many files, each containing only one instrument with no polyphony. You can then use a program like [TiMidity++](http://timidity.sourceforge.net/) to convert them to WAV files. I suggest you look for alternative soundfonts like [SC55Soundfont](https://github.com/trevor0402/SC55Soundfont). Again, this is not automatic.
 
 ## Commandline
 
