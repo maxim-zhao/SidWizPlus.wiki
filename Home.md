@@ -26,7 +26,7 @@ In order to automatically convert some emulated video game music files like:
 * Playback length for formats that do not have length data
 * Fade-out time
 
-In order to automatically convert C64 SID emulated video game music files, you will need a copy of [SidPlayFP](https://sourceforge.net/projects/sidplay-residfp/).
+In order to automatically convert C64 SID emulated video game music files, you will need a copy of [SidPlayFP](https://github.com/libsidplayfp/sidplayfp/releases).
 
 In order to not-automatically convert modules (MOD, XM, S3M, MPTM, ...), I recommend [OpenMPT](https://openmpt.org/). It lets you convert files using its "Lossless export" option, in either channel or instrument modes.
 
